@@ -1,0 +1,114 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+#root{
+    display: flex;
+    flex-direction: column;
+    min-height: 50VH:auto
+}s
+.titleheader{
+    color:rgb(0, 0, 0);
+    font-family: monospace;
+}
+
+.titulo-sub{
+    background-color:rgb(7, 182, 7);;
+}
+.container{
+    display:flex;
+    flex: 1;
+    min-height: 100vh;
+}
+.a {
+    text-align: center;
+    background-color: #000000;
+    border-radius: 10px;
+    border: green 2px solid;
+    align-items: center;
+}
+aside{
+    width: 100px;
+    background-color: black;
+}
+main{
+    display: grid;
+    border: 1px solid rgb(0, 0, 0);
+    flex: 1;
+    background: url("bg.gif") ;
+}
+header{
+    display: flex;
+    align-items: center;
+    background-color: #000000;
+    color: white;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+header .headerimg{
+    width: 100px;
+    height: auto;
+    margin-right: 10px;   
+}
+
+.productimg2{
+    width: 150px;
+    height: auto;
+}
+.productimg4{
+    width: 200px;
+    height: auto;
+}
+
+section{
+   isplay: flex;
+    flex-direction: row; /* Mantiene el contenido uno abajo del otro */
+    justify-content: center; /* Centrado vertical */
+    align-items: center;    /* Centrado horizontal */
+    position: relative;     /* Útil si quieres mover el botón con precisión */
+}
+.buy-button {
+    position: absolute; /* Posiciona el botón de manera absoluta dentro del contenedor */
+    bottom: 10px;       /* Ajusta la distancia desde la parte inferior del contenedor */
+    left: 50%;         /* Centra horizontalmente el botón */
+    transform: translateX(-50%); /* Ajusta para centrar exactamente */
+    padding: 10px;
+    background-color: rgb(7, 182, 7);
+    color: white;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 100px;
+    cursor: pointer;
+}
+#product {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); 
+    gap: 2rem; 
+    padding: 2rem; 
+    justify-content: center;
+    align-content: start; 
+}
+footer{
+    border: 1px solid rgb(0, 0, 0);
+}
+aside{
+    width: 150px;
+    padding: 30px;
+    color: black;
+    font: 'Courier New', Courier, monospace;
+}
+aside ul li{
+    font-family: 'Courier New', Courier, monospace;
+    list-style: none;
+    margin-bottom: 10px;
+}
+.productimg{
+    width: 90px;
+    height: auto;;
+}
+aside ul li a{
+    text-decoration: none;
+    color: rgb(7, 182, 7);;
+}
